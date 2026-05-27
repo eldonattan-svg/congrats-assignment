@@ -1,0 +1,6 @@
+name=input("enter your name")
+print("name")
+greetings=input("enter your salutations")
+print("greetings")
+age=input("enter your age")
+print(age)
